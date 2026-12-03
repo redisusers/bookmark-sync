@@ -1,0 +1,9 @@
+/* Popup-only styles, on top of options.css. */
+body {
+  margin: 0.75rem;
+  min-width: 18rem;
+  max-width: 24rem;
+}
+
+p { margin: 0.3rem 0; }
+#error:empty, #review:empty { display: none; }

@@ -1,0 +1,1 @@
+{"app":"bookmark-sync","schema":1,"epoch":"3f1c9a52-7d4e-4b8a-9c61-2e5f0a7b8d94","enc":"aes-gcm","kdf":{"alg":"PBKDF2-SHA256","iter":100000,"salt":"AAECAwQFBgcICQoLDA0ODw=="},"check":{"iv":"AQEBAQEBAQEBAQEB","ct":"1Y2rx8bMX32EQCHDTIPq/cOgQHKvO8ZQLn9nVzg="}}

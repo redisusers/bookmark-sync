@@ -1,0 +1,32 @@
+{
+  "name": "bookmark-sync",
+  "version": "0.1.0",
+  "description": "Browser extension that syncs bookmarks to a Redis you bring: Upstash over REST, or Redis/Valkey behind serverless-redis-http.",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./core": "./src/core/index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "test": "vitest run",
+    "build": "node scripts/build.js",
+    "build:chrome": "node scripts/build.js chrome",
+    "build:firefox": "node scripts/build.js firefox",
+    "lint:firefox": "node scripts/build.js firefox && web-ext lint --source-dir dist/firefox",
+    "test:live": "vitest run test/live"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-jsdoc": "^65.6.3",
+    "fake-indexeddb": "^6.2.8",
+    "globals": "^17.15.0",
+    "vitest": "^5.1.2",
+    "web-ext": "^10.8.0"
+  }
+}

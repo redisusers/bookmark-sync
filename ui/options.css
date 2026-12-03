@@ -1,0 +1,67 @@
+/* Shared styles for the options page and the popup. */
+:root {
+  color-scheme: light dark;
+  --muted: #5f6368;
+  --error: #b3261e;
+  --warning: #8a5a00;
+  --border: #c4c7c5;
+  --focus: #0b57d0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --muted: #b0b3b8;
+    --error: #f2b8b5;
+    --warning: #f0c36d;
+    --border: #5f6368;
+    --focus: #a8c7fa;
+  }
+}
+
+body {
+  font: 14px/1.4 system-ui, sans-serif;
+  margin: 1rem;
+  max-width: 48rem;
+}
+
+h1 { font-size: 1.4rem; margin: 0 0 0.5rem; }
+h2 { font-size: 1.1rem; margin: 0 0 0.5rem; }
+
+section {
+  border-top: 1px solid var(--border);
+  padding: 0.75rem 0;
+}
+
+.field { margin: 0 0 0.75rem; }
+.field label { display: block; font-weight: 600; }
+.field input { box-sizing: border-box; width: 100%; max-width: 32rem; padding: 0.3rem; font: inherit; }
+.field input[type="number"] { width: 6rem; }
+
+.hint { color: var(--muted); margin: 0.2rem 0 0; font-size: 0.9em; }
+.error, .hint.error { color: var(--error); }
+.warning, .hint.warning { color: var(--warning); }
+input[aria-invalid="true"] { border-color: var(--error); }
+
+.actions { margin: 0.5rem 0; }
+button { font: inherit; padding: 0.3rem 0.8rem; cursor: pointer; }
+button:disabled { cursor: default; }
+button.danger { color: var(--error); font-weight: 600; }
+
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+.confirm { display: inline-block; border: 1px solid var(--error); padding: 0.4rem 0.6rem; margin: 0.25rem 0; }
+.confirm p { margin: 0 0 0.4rem; }
+
+pre.acl { overflow-x: auto; padding: 0.5rem; border: 1px solid var(--border); white-space: pre; }
+
+fieldset { border: 1px solid var(--border); }
+.radio { margin: 0.2rem 0; }
+
+table { border-collapse: collapse; width: 100%; }
+caption { text-align: left; color: var(--muted); }
+th, td { border: 1px solid var(--border); padding: 0.25rem 0.4rem; text-align: left; overflow-wrap: anywhere; }
+
+.removals li, .devices li { margin: 0.3rem 0; overflow-wrap: anywhere; }
+.url { color: var(--muted); }
+
+[hidden] { display: none !important; }
